@@ -1,2 +1,2 @@
 ### Table of Contents
-Commands and Permissions ................ [Commands](https://github.com/)
+1. [Commands and Permissions](https://github.com/FruityL00ps/FlyRaffler/wiki/Commands)
