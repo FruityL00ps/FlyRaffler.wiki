@@ -1,11 +1,8 @@
-When you run the _/startraffle [count]_ command, it first checks how many arguments you provided. 
-
+When you run the _/startraffle [count]_ command, it first checks if you provided arguments.
 ```java
 if (args.length >= 1) { ... }
 ```
-
 If you provided 1 or more arguments, it checks if the first argument is numeric or not.
-
 ```java
 if (isNumeric(args[0])) { ... }
 ```
